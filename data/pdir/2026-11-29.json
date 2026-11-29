@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-11-29",
   "inicio": "2026-11-28T07:00:00-05:00",
-  "fin": "2026-11-29T06:00:00-05:00",
-  "generado": "2026-11-29T06:46:24.273096-05:00",
+  "fin": "2026-11-29T07:00:00-05:00",
+  "generado": "2026-11-29T07:53:34.451173-05:00",
   "producto": "pdir",
-  "estado_acumulado": "parcial",
-  "horas_acumuladas": 23,
+  "estado_acumulado": "completo",
+  "horas_acumuladas": 24,
   "fin_objetivo": "2026-11-29T07:00:00-05:00",
-  "intervalos": 23,
+  "intervalos": 24,
   "unidad": "mm",
   "bounds": [
     [
@@ -31,15 +31,15 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–1.97",
-      ">1.97–5.38",
+      "0.00–1.96",
+      ">1.96–5.38",
       ">5.38–9.13",
       ">9.13–13.60",
       ">13.60–29.46"
     ],
     "limites": [
       0.0,
-      1.97,
+      1.96,
       5.38,
       9.13,
       13.6,
@@ -210,7 +210,7 @@
       "canton": "RIOBAMBA",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 7.26,
+      "media_mm": 7.3,
       "maxima_mm": 15.66,
       "cobertura_valida_pct": 100.0,
       "celdas": 85
@@ -240,7 +240,7 @@
       "canton": "CHAMBO",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 10.82,
+      "media_mm": 10.84,
       "maxima_mm": 15.66,
       "cobertura_valida_pct": 100.0,
       "celdas": 18
@@ -620,7 +620,7 @@
       "canton": "CHONE",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 0.95,
+      "media_mm": 0.96,
       "maxima_mm": 14.41,
       "cobertura_valida_pct": 100.0,
       "celdas": 221
@@ -759,6 +759,7 @@
     "pdirnow1h26112907.bin.gz",
     "pdirnow1h26112908.bin.gz",
     "pdirnow1h26112909.bin.gz",
-    "pdirnow1h26112910.bin.gz"
+    "pdirnow1h26112910.bin.gz",
+    "pdirnow1h26112911.bin.gz"
   ]
 }
