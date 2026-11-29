@@ -1,7 +1,11 @@
 {
   "fuente": "PDIR-Now CHRS",
-  "intento": "2026-11-28T21:20:07.341446-05:00",
-  "fecha_fin_solicitada": "2026-11-28",
-  "estado": "completo",
-  "mensaje": "24 intervalos completos; simbologia actualizada."
+  "intento": "2026-11-29T06:46:24.273096-05:00",
+  "fecha_fin_solicitada": "2026-11-29",
+  "estado": "parcial",
+  "mensaje": "Parcial: 23/24 horas procesadas.",
+  "fecha_fin": "2026-11-29",
+  "horas_acumuladas": 23,
+  "inicio": "2026-11-28T07:00:00-05:00",
+  "fin": "2026-11-29T06:00:00-05:00"
 }
