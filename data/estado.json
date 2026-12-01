@@ -1,11 +1,8 @@
 {
   "fuente": "NASA GPM IMERG Early",
-  "intento": "2026-12-01T11:05:48.397764-05:00",
+  "intento": "2026-12-01T13:16:00.705026-05:00",
   "fecha_fin_solicitada": "2026-12-01",
-  "estado": "pendiente",
-  "mensaje": "Faltan 2 de 48 intervalos; se conserva el ultimo periodo completo.",
-  "faltantes_utc": [
-    "2026-12-01T11:00:00+00:00",
-    "2026-12-01T11:30:00+00:00"
-  ]
+  "estado": "completo",
+  "mensaje": "48 intervalos procesados.",
+  "fecha_fin": "2026-12-01"
 }
