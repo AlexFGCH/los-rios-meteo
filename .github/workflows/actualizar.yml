@@ -49,13 +49,35 @@ jobs:
         run: python -u scripts/actualizar_fuentes.py
 
       - name: Guardar resultados
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data
-          if ! git diff --cached --quiet; then
+          if git diff --cached --quiet; then
+            echo 'No hay resultados nuevos para guardar.'
+          else
             git commit -m 'Actualizar precipitacion y estado de descarga'
-            git push
+            guardado=false
+            for intento in 1 2 3 4; do
+              # Incorporar subidas o cambios nuevos sin sobrescribirlos.
+              if ! git pull --rebase origin main; then
+                git rebase --abort || true
+                echo '::error::Hay un conflicto al sincronizar los resultados. No se sobrescribieron cambios remotos.'
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                guardado=true
+                break
+              fi
+              echo "La rama cambio durante el envio. Reintentando sincronizacion ($intento/4)."
+              sleep 3
+            done
+            if [ "$guardado" != true ]; then
+              echo '::error::No se pudieron guardar los resultados tras cuatro intentos. Se conservan los cambios remotos.'
+              exit 1
+            fi
           fi
 
       - name: Preparar pagina
