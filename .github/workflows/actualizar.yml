@@ -5,9 +5,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # UTC: en Ecuador continental (UTC-5), cada media hora de 06:17 a 11:47.
+    # UTC: en Ecuador continental (UTC-5), cada media hora de 05:17 a 11:47.
     # Evita el minuto 00 y vuelve a consultar si la fuente publica con retraso.
-    - cron: '17,47 11-16 * * *'
+    - cron: '17,47 10-16 * * *'
     # Ecuador: 12:17, 14:17, 16:17, 18:17, 20:17 y 22:17.
     - cron: '17 17,19,21,23,1,3 * * *'
     
