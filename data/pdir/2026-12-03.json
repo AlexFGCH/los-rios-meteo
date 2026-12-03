@@ -875,5 +875,6 @@
   "recuperados_3h": [
     "pdirnow3h26120221.bin.gz"
   ],
-  "metodo_temporal": "Cobertura consecutiva desde 07h00 Ecuador: archivos de 1h y, ante huecos, bloques oficiales de 3h sin solapamiento."
+  "metodo_temporal": "Cobertura consecutiva desde 07h00 Ecuador: archivos de 1h y, ante huecos, bloques oficiales de 3h sin solapamiento.",
+  "simbologia_actualizada": "2026-12-03T08:15:35.151472-05:00"
 }
