@@ -1,0 +1,883 @@
+{
+  "fuente": "PDIR-Now CHRS",
+  "fecha_fin": "2026-12-05",
+  "inicio": "2026-12-04T07:00:00-05:00",
+  "fin": "2026-12-05T06:00:00-05:00",
+  "generado": "2026-12-05T06:09:43.850115-05:00",
+  "producto": "pdir",
+  "estado_acumulado": "parcial",
+  "horas_acumuladas": 23,
+  "fin_objetivo": "2026-12-05T07:00:00-05:00",
+  "intervalos": 23,
+  "unidad": "mm",
+  "bounds": [
+    [
+      -2.8000000000000034,
+      -80.59999999999997
+    ],
+    [
+      0.1599999999999966,
+      -78.31999999999996
+    ]
+  ],
+  "imagen": "data/pdir/2026-12-05.png",
+  "raster": "data/pdir/2026-12-05.tif",
+  "resolucion": "0.04 grados (aprox. 4.4 km)",
+  "metodo_media": "Ponderada por area de interseccion con celdas nativas; solo cobertura completa.",
+  "metodo_maxima": "Mayor acumulado entre celdas nativas con interseccion de area positiva.",
+  "leyenda": {
+    "metodo": "Natural Breaks (Jenks)",
+    "categorias_solicitadas": 5,
+    "categorias": 5,
+    "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
+    "rangos": [
+      "0.04–48.61",
+      ">48.61–102.60",
+      ">102.60–158.86",
+      ">158.86–224.56",
+      ">224.56–345.46"
+    ],
+    "limites": [
+      0.04,
+      48.61,
+      102.6,
+      158.86,
+      224.56,
+      345.46
+    ],
+    "colores": [
+      "#2892c7",
+      "#a0c29b",
+      "#fafa64",
+      "#fa8d34",
+      "#e81014"
+    ],
+    "nota": "Los rangos cambian segun el periodo."
+  },
+  "cantones": [
+    {
+      "codigo": "0201",
+      "canton": "GUARANDA",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 39.89,
+      "maxima_mm": 102.6,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 128
+    },
+    {
+      "codigo": "0202",
+      "canton": "CHILLANES",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 34.54,
+      "maxima_mm": 66.72,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 53
+    },
+    {
+      "codigo": "0203",
+      "canton": "CHIMBO",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 52.01,
+      "maxima_mm": 91.75,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 24
+    },
+    {
+      "codigo": "0204",
+      "canton": "ECHEANDÍA",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 82.16,
+      "maxima_mm": 123.5,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 27
+    },
+    {
+      "codigo": "0205",
+      "canton": "SAN MIGUEL",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 43.56,
+      "maxima_mm": 91.51,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 51
+    },
+    {
+      "codigo": "0206",
+      "canton": "CALUMA",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 69.37,
+      "maxima_mm": 107.64,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 22
+    },
+    {
+      "codigo": "0207",
+      "canton": "LAS NAVES",
+      "provincia": "BOLÍVAR",
+      "anio": "2025",
+      "media_mm": 90.6,
+      "maxima_mm": 105.02,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 18
+    },
+    {
+      "codigo": "0303",
+      "canton": "CAÑAR",
+      "provincia": "CAÑAR",
+      "anio": "2025",
+      "media_mm": 29.22,
+      "maxima_mm": 86.29,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 135
+    },
+    {
+      "codigo": "0305",
+      "canton": "EL TAMBO",
+      "provincia": "CAÑAR",
+      "anio": "2025",
+      "media_mm": 12.37,
+      "maxima_mm": 24.26,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 11
+    },
+    {
+      "codigo": "0307",
+      "canton": "SUSCAL",
+      "provincia": "CAÑAR",
+      "anio": "2025",
+      "media_mm": 33.63,
+      "maxima_mm": 41.95,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 7
+    },
+    {
+      "codigo": "0502",
+      "canton": "LA MANÁ",
+      "provincia": "COTOPAXI",
+      "anio": "2025",
+      "media_mm": 116.52,
+      "maxima_mm": 188.09,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 54
+    },
+    {
+      "codigo": "0503",
+      "canton": "PANGUA",
+      "provincia": "COTOPAXI",
+      "anio": "2025",
+      "media_mm": 88.17,
+      "maxima_mm": 164.35,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 56
+    },
+    {
+      "codigo": "0504",
+      "canton": "PUJILÍ",
+      "provincia": "COTOPAXI",
+      "anio": "2025",
+      "media_mm": 39.68,
+      "maxima_mm": 121.61,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 98
+    },
+    {
+      "codigo": "0505",
+      "canton": "SALCEDO",
+      "provincia": "COTOPAXI",
+      "anio": "2025",
+      "media_mm": 9.81,
+      "maxima_mm": 31.47,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 45
+    },
+    {
+      "codigo": "0507",
+      "canton": "SIGCHOS",
+      "provincia": "COTOPAXI",
+      "anio": "2025",
+      "media_mm": 66.53,
+      "maxima_mm": 151.59,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 96
+    },
+    {
+      "codigo": "0601",
+      "canton": "RIOBAMBA",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 11.73,
+      "maxima_mm": 38.67,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 85
+    },
+    {
+      "codigo": "0602",
+      "canton": "ALAUSÍ",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 18.9,
+      "maxima_mm": 54.7,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 88
+    },
+    {
+      "codigo": "0603",
+      "canton": "COLTA",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 29.49,
+      "maxima_mm": 47.7,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 63
+    },
+    {
+      "codigo": "0604",
+      "canton": "CHAMBO",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 9.02,
+      "maxima_mm": 17.48,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 18
+    },
+    {
+      "codigo": "0605",
+      "canton": "CHUNCHI",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 24.3,
+      "maxima_mm": 49.4,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 27
+    },
+    {
+      "codigo": "0606",
+      "canton": "GUAMOTE",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 15.32,
+      "maxima_mm": 38.67,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 90
+    },
+    {
+      "codigo": "0607",
+      "canton": "GUANO",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 3.08,
+      "maxima_mm": 15.93,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 42
+    },
+    {
+      "codigo": "0608",
+      "canton": "PALLATANGA",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 18.18,
+      "maxima_mm": 32.66,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 30
+    },
+    {
+      "codigo": "0610",
+      "canton": "CUMANDÁ",
+      "provincia": "CHIMBORAZO",
+      "anio": "2025",
+      "media_mm": 48.76,
+      "maxima_mm": 86.98,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 23
+    },
+    {
+      "codigo": "0902",
+      "canton": "ALFREDO BAQUERIZO MORENO (JUJÁN)",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 183.98,
+      "maxima_mm": 231.83,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 20
+    },
+    {
+      "codigo": "0904",
+      "canton": "BALZAR",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 107.29,
+      "maxima_mm": 203.68,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 90
+    },
+    {
+      "codigo": "0905",
+      "canton": "COLIMES",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 128.95,
+      "maxima_mm": 240.39,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 63
+    },
+    {
+      "codigo": "0906",
+      "canton": "DAULE",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 240.09,
+      "maxima_mm": 286.27,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 43
+    },
+    {
+      "codigo": "0908",
+      "canton": "EL EMPALME",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 184.32,
+      "maxima_mm": 272.02,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 51
+    },
+    {
+      "codigo": "0909",
+      "canton": "EL TRIUNFO",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 109.68,
+      "maxima_mm": 219.54,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 51
+    },
+    {
+      "codigo": "0910",
+      "canton": "MILAGRO",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 186.18,
+      "maxima_mm": 224.1,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 37
+    },
+    {
+      "codigo": "0912",
+      "canton": "NARANJITO",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 114.68,
+      "maxima_mm": 170.21,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 19
+    },
+    {
+      "codigo": "0913",
+      "canton": "PALESTINA",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 137.1,
+      "maxima_mm": 191.78,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 20
+    },
+    {
+      "codigo": "0916",
+      "canton": "SAMBORONDÓN",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 240.84,
+      "maxima_mm": 281.44,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 35
+    },
+    {
+      "codigo": "0918",
+      "canton": "SANTA LUCÍA",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 182.93,
+      "maxima_mm": 246.99,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 30
+    },
+    {
+      "codigo": "0919",
+      "canton": "SALITRE",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 202.85,
+      "maxima_mm": 231.83,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 35
+    },
+    {
+      "codigo": "0920",
+      "canton": "SAN JACINTO DE YAGUACHI",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 212.28,
+      "maxima_mm": 274.34,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 49
+    },
+    {
+      "codigo": "0922",
+      "canton": "SIMÓN BOLÍVAR",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 130.72,
+      "maxima_mm": 196.4,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 28
+    },
+    {
+      "codigo": "0923",
+      "canton": "CORONEL MARCELINO MARIDUEÑA",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 123.32,
+      "maxima_mm": 219.54,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 26
+    },
+    {
+      "codigo": "0924",
+      "canton": "LOMAS DE SARGENTILLO",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 236.75,
+      "maxima_mm": 264.61,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 11
+    },
+    {
+      "codigo": "0925",
+      "canton": "NOBOL",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 264.13,
+      "maxima_mm": 284.1,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 17
+    },
+    {
+      "codigo": "0927",
+      "canton": "GENERAL  ANTONIO ELIZALDE",
+      "provincia": "GUAYAS",
+      "anio": "2025",
+      "media_mm": 48.23,
+      "maxima_mm": 86.13,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 17
+    },
+    {
+      "codigo": "1201",
+      "canton": "BABAHOYO",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 143.45,
+      "maxima_mm": 231.83,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 88
+    },
+    {
+      "codigo": "1202",
+      "canton": "BABA",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 206.84,
+      "maxima_mm": 235.08,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 47
+    },
+    {
+      "codigo": "1203",
+      "canton": "MONTALVO",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 101.9,
+      "maxima_mm": 143.41,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 33
+    },
+    {
+      "codigo": "1204",
+      "canton": "PUEBLOVIEJO",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 205.58,
+      "maxima_mm": 233.54,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 29
+    },
+    {
+      "codigo": "1205",
+      "canton": "QUEVEDO",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 196.87,
+      "maxima_mm": 240.86,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 37
+    },
+    {
+      "codigo": "1206",
+      "canton": "URDANETA",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 144.62,
+      "maxima_mm": 228.48,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 34
+    },
+    {
+      "codigo": "1207",
+      "canton": "VENTANAS",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 139.93,
+      "maxima_mm": 206.01,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 46
+    },
+    {
+      "codigo": "1208",
+      "canton": "VINCES",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 138.35,
+      "maxima_mm": 215.44,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 62
+    },
+    {
+      "codigo": "1209",
+      "canton": "PALENQUE",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 99.68,
+      "maxima_mm": 186.19,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 45
+    },
+    {
+      "codigo": "1210",
+      "canton": "BUENA FE",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 281.14,
+      "maxima_mm": 345.46,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 53
+    },
+    {
+      "codigo": "1211",
+      "canton": "VALENCIA",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 180.7,
+      "maxima_mm": 292.58,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 72
+    },
+    {
+      "codigo": "1212",
+      "canton": "MOCACHE",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 170.73,
+      "maxima_mm": 232.91,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 45
+    },
+    {
+      "codigo": "1213",
+      "canton": "QUINSALOMA",
+      "provincia": "LOS RÍOS",
+      "anio": "2025",
+      "media_mm": 140.18,
+      "maxima_mm": 190.37,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 32
+    },
+    {
+      "codigo": "1302",
+      "canton": "BOLÍVAR",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 69.93,
+      "maxima_mm": 124.81,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 47
+    },
+    {
+      "codigo": "1303",
+      "canton": "CHONE",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 102.9,
+      "maxima_mm": 311.45,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 221
+    },
+    {
+      "codigo": "1304",
+      "canton": "EL CARMEN",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 174.26,
+      "maxima_mm": 345.46,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 123
+    },
+    {
+      "codigo": "1305",
+      "canton": "FLAVIO ALFARO",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 105.92,
+      "maxima_mm": 248.67,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 99
+    },
+    {
+      "codigo": "1311",
+      "canton": "PICHINCHA",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 136.0,
+      "maxima_mm": 296.18,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 83
+    },
+    {
+      "codigo": "1313",
+      "canton": "SANTA ANA",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 39.12,
+      "maxima_mm": 111.33,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 75
+    },
+    {
+      "codigo": "1318",
+      "canton": "OLMEDO",
+      "provincia": "MANABÍ",
+      "anio": "2025",
+      "media_mm": 49.88,
+      "maxima_mm": 138.65,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 27
+    },
+    {
+      "codigo": "1801",
+      "canton": "AMBATO",
+      "provincia": "TUNGURAHUA",
+      "anio": "2025",
+      "media_mm": 8.16,
+      "maxima_mm": 22.07,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 73
+    },
+    {
+      "codigo": "1804",
+      "canton": "MOCHA",
+      "provincia": "TUNGURAHUA",
+      "anio": "2025",
+      "media_mm": 3.98,
+      "maxima_mm": 8.45,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 14
+    },
+    {
+      "codigo": "1806",
+      "canton": "QUERO",
+      "provincia": "TUNGURAHUA",
+      "anio": "2025",
+      "media_mm": 2.18,
+      "maxima_mm": 4.19,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 18
+    },
+    {
+      "codigo": "1809",
+      "canton": "TISALEO",
+      "provincia": "TUNGURAHUA",
+      "anio": "2025",
+      "media_mm": 4.36,
+      "maxima_mm": 5.64,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 8
+    },
+    {
+      "codigo": "2301",
+      "canton": "SANTO DOMINGO",
+      "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
+      "anio": "2025",
+      "media_mm": 155.8,
+      "maxima_mm": 294.38,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 226
+    },
+    {
+      "codigo": "9006",
+      "canton": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
+      "provincia": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
+      "anio": "2025",
+      "media_mm": 5.33,
+      "maxima_mm": 11.24,
+      "cobertura_valida_pct": 100.0,
+      "celdas": 48
+    }
+  ],
+  "originales": [
+    "pdirnow1h26120412.bin.gz",
+    "pdirnow1h26120413.bin.gz",
+    "pdirnow1h26120414.bin.gz",
+    "pdirnow1h26120415.bin.gz",
+    "pdirnow1h26120416.bin.gz",
+    "pdirnow1h26120417.bin.gz",
+    "pdirnow1h26120418.bin.gz",
+    "pdirnow1h26120419.bin.gz",
+    "pdirnow1h26120420.bin.gz",
+    "pdirnow1h26120421.bin.gz",
+    "pdirnow1h26120422.bin.gz",
+    "pdirnow1h26120423.bin.gz",
+    "pdirnow1h26120500.bin.gz",
+    "pdirnow1h26120501.bin.gz",
+    "pdirnow1h26120502.bin.gz",
+    "pdirnow1h26120503.bin.gz",
+    "pdirnow1h26120504.bin.gz",
+    "pdirnow1h26120505.bin.gz",
+    "pdirnow1h26120506.bin.gz",
+    "pdirnow1h26120507.bin.gz",
+    "pdirnow1h26120508.bin.gz",
+    "pdirnow1h26120509.bin.gz",
+    "pdirnow1h26120510.bin.gz"
+  ],
+  "intervalos_fuente": [
+    {
+      "archivo": "pdirnow1h26120412.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120413.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120414.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T14:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120415.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T15:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120416.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120417.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120418.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T18:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120419.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T19:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120420.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T20:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120421.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T21:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120422.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T22:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120423.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-04T23:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120500.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T00:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120501.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T01:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120502.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T02:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120503.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T03:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120504.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T04:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120505.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T05:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120506.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T06:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120507.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T07:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120508.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T08:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120509.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120510.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-05T10:00:00+00:00"
+    }
+  ],
+  "recuperados_3h": [],
+  "metodo_temporal": "Cobertura consecutiva desde 07h00 Ecuador: archivos de 1h y, ante huecos, bloques oficiales de 3h sin solapamiento."
+}
