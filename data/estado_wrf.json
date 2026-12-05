@@ -1,12 +1,12 @@
 {
   "fuente": "WRF",
   "estado": "completo",
-  "intento": "2026-12-05T06:11:02.229229-05:00",
-  "inicializacion": "2026-12-04T07:00:00+00:00",
+  "intento": "2026-12-05T07:06:48.902046-05:00",
+  "inicializacion": "2026-12-05T07:00:00+00:00",
   "periodos": [
-    "20261204T0700Z_20261204T0700Z",
-    "20261204T0700Z_20261205T0700Z",
-    "20261204T0700Z_20261206T0700Z"
+    "20261205T0700Z_20261205T0700Z",
+    "20261205T0700Z_20261206T0700Z",
+    "20261205T0700Z_20261207T0700Z"
   ],
   "mensaje": "Pronostico diario; intervalo horario exacto pendiente de confirmar."
 }
