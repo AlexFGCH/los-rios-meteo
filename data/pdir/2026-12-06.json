@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-06",
   "inicio": "2026-12-05T07:00:00-05:00",
-  "fin": "2026-12-06T05:00:00-05:00",
-  "generado": "2026-12-06T06:05:31.414377-05:00",
+  "fin": "2026-12-06T06:00:00-05:00",
+  "generado": "2026-12-06T07:00:30.308463-05:00",
   "producto": "pdir",
   "estado_acumulado": "parcial",
-  "horas_acumuladas": 22,
+  "horas_acumuladas": 23,
   "fin_objetivo": "2026-12-06T07:00:00-05:00",
-  "intervalos": 22,
+  "intervalos": 23,
   "unidad": "mm",
   "bounds": [
     [
@@ -31,18 +31,18 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–10.42",
-      ">10.42–21.37",
-      ">21.37–37.70",
-      ">37.70–64.16",
-      ">64.16–111.99"
+      "0.00–10.53",
+      ">10.53–21.06",
+      ">21.06–36.58",
+      ">36.58–63.32",
+      ">63.32–111.99"
     ],
     "limites": [
       0.0,
-      10.42,
-      21.37,
-      37.7,
-      64.16,
+      10.53,
+      21.06,
+      36.58,
+      63.32,
       111.99
     ],
     "colores": [
@@ -130,7 +130,7 @@
       "canton": "CAÑAR",
       "provincia": "CAÑAR",
       "anio": "2025",
-      "media_mm": 9.84,
+      "media_mm": 9.86,
       "maxima_mm": 80.09,
       "cobertura_valida_pct": 100.0,
       "celdas": 135
@@ -200,7 +200,7 @@
       "canton": "SIGCHOS",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 10.91,
+      "media_mm": 10.93,
       "maxima_mm": 22.9,
       "cobertura_valida_pct": 100.0,
       "celdas": 96
@@ -220,7 +220,7 @@
       "canton": "ALAUSÍ",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 4.06,
+      "media_mm": 4.1,
       "maxima_mm": 11.11,
       "cobertura_valida_pct": 100.0,
       "celdas": 88
@@ -260,8 +260,8 @@
       "canton": "GUAMOTE",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 3.68,
-      "maxima_mm": 9.41,
+      "media_mm": 3.73,
+      "maxima_mm": 10.16,
       "cobertura_valida_pct": 100.0,
       "celdas": 90
     },
@@ -330,7 +330,7 @@
       "canton": "DAULE",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 25.54,
+      "media_mm": 25.56,
       "maxima_mm": 34.89,
       "cobertura_valida_pct": 100.0,
       "celdas": 43
@@ -340,8 +340,8 @@
       "canton": "EL EMPALME",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 18.58,
-      "maxima_mm": 25.43,
+      "media_mm": 18.97,
+      "maxima_mm": 26.63,
       "cobertura_valida_pct": 100.0,
       "celdas": 51
     },
@@ -461,7 +461,7 @@
       "provincia": "GUAYAS",
       "anio": "2025",
       "media_mm": 24.1,
-      "maxima_mm": 26.12,
+      "maxima_mm": 26.18,
       "cobertura_valida_pct": 100.0,
       "celdas": 17
     },
@@ -520,8 +520,8 @@
       "canton": "QUEVEDO",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 18.17,
-      "maxima_mm": 25.82,
+      "media_mm": 18.6,
+      "maxima_mm": 26.63,
       "cobertura_valida_pct": 100.0,
       "celdas": 37
     },
@@ -570,8 +570,8 @@
       "canton": "BUENA FE",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 16.27,
-      "maxima_mm": 24.93,
+      "media_mm": 19.54,
+      "maxima_mm": 34.6,
       "cobertura_valida_pct": 100.0,
       "celdas": 53
     },
@@ -580,8 +580,8 @@
       "canton": "VALENCIA",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 14.63,
-      "maxima_mm": 25.96,
+      "media_mm": 17.51,
+      "maxima_mm": 34.6,
       "cobertura_valida_pct": 100.0,
       "celdas": 72
     },
@@ -590,7 +590,7 @@
       "canton": "MOCACHE",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 12.6,
+      "media_mm": 12.62,
       "maxima_mm": 20.36,
       "cobertura_valida_pct": 100.0,
       "celdas": 45
@@ -610,7 +610,7 @@
       "canton": "BOLÍVAR",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 14.69,
+      "media_mm": 14.72,
       "maxima_mm": 30.91,
       "cobertura_valida_pct": 100.0,
       "celdas": 47
@@ -620,7 +620,7 @@
       "canton": "CHONE",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 9.45,
+      "media_mm": 9.7,
       "maxima_mm": 31.25,
       "cobertura_valida_pct": 100.0,
       "celdas": 221
@@ -630,7 +630,7 @@
       "canton": "EL CARMEN",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 12.39,
+      "media_mm": 13.07,
       "maxima_mm": 25.58,
       "cobertura_valida_pct": 100.0,
       "celdas": 123
@@ -650,7 +650,7 @@
       "canton": "PICHINCHA",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 17.99,
+      "media_mm": 18.74,
       "maxima_mm": 33.12,
       "cobertura_valida_pct": 100.0,
       "celdas": 83
@@ -660,8 +660,8 @@
       "canton": "SANTA ANA",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 26.97,
-      "maxima_mm": 41.96,
+      "media_mm": 26.99,
+      "maxima_mm": 42.46,
       "cobertura_valida_pct": 100.0,
       "celdas": 75
     },
@@ -720,8 +720,8 @@
       "canton": "SANTO DOMINGO",
       "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
       "anio": "2025",
-      "media_mm": 11.13,
-      "maxima_mm": 21.58,
+      "media_mm": 11.84,
+      "maxima_mm": 22.59,
       "cobertura_valida_pct": 100.0,
       "celdas": 226
     },
@@ -730,8 +730,8 @@
       "canton": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "provincia": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "anio": "2025",
-      "media_mm": 6.79,
-      "maxima_mm": 10.46,
+      "media_mm": 7.4,
+      "maxima_mm": 11.35,
       "cobertura_valida_pct": 100.0,
       "celdas": 48
     }
@@ -758,7 +758,8 @@
     "pdirnow1h26120606.bin.gz",
     "pdirnow1h26120607.bin.gz",
     "pdirnow1h26120608.bin.gz",
-    "pdirnow1h26120609.bin.gz"
+    "pdirnow1h26120609.bin.gz",
+    "pdirnow1h26120610.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -870,6 +871,11 @@
       "archivo": "pdirnow1h26120609.bin.gz",
       "horas": 1,
       "inicio": "2026-12-06T09:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120610.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-06T10:00:00+00:00"
     }
   ],
   "recuperados_3h": [],
