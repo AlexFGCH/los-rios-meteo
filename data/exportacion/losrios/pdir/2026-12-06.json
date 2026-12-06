@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "firma": "4ad646608740ac22bc217154f1f6569a1ee7dee947b1f31bcd6354272f900330",
+  "firma": "0f7f626098799887c5834ef824935aa7e7a8d31698b8a2c8e481218a75407587",
   "fuente": "pdir",
   "ambito": "losrios",
   "unidad": "mm",
-  "original_generado": "2026-12-06T07:00:30.308463-05:00",
-  "generado": "2026-12-06T12:02:22.236707+00:00",
+  "original_generado": "2026-12-06T08:17:07.195602-05:00",
+  "generado": "2026-12-06T13:18:45.234813+00:00",
   "imagen": "data/exportacion/losrios/pdir/2026-12-06.png",
   "bounds": [
     [
@@ -24,15 +24,15 @@
     "titulo": "Acumulado estimado (mm)",
     "ambito": "Provincia de Los Rios",
     "rangos": [
-      "1.86–14.95",
-      ">14.95–29.37",
+      "1.86–15.01",
+      ">15.01–29.37",
       ">29.37–50.37",
       ">50.37–75.71",
       ">75.71–111.99"
     ],
     "limites": [
       1.86,
-      14.95,
+      15.01,
       29.37,
       50.37,
       75.71,

@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-06",
   "inicio": "2026-12-05T07:00:00-05:00",
-  "fin": "2026-12-06T06:00:00-05:00",
-  "generado": "2026-12-06T07:00:30.308463-05:00",
+  "fin": "2026-12-06T07:00:00-05:00",
+  "generado": "2026-12-06T08:17:07.195602-05:00",
   "producto": "pdir",
-  "estado_acumulado": "parcial",
-  "horas_acumuladas": 23,
+  "estado_acumulado": "completo",
+  "horas_acumuladas": 24,
   "fin_objetivo": "2026-12-06T07:00:00-05:00",
-  "intervalos": 23,
+  "intervalos": 24,
   "unidad": "mm",
   "bounds": [
     [
@@ -31,16 +31,16 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–10.53",
-      ">10.53–21.06",
-      ">21.06–36.58",
+      "0.00–10.49",
+      ">10.49–21.01",
+      ">21.01–36.58",
       ">36.58–63.32",
       ">63.32–111.99"
     ],
     "limites": [
       0.0,
-      10.53,
-      21.06,
+      10.49,
+      21.01,
       36.58,
       63.32,
       111.99
@@ -60,7 +60,7 @@
       "canton": "GUARANDA",
       "provincia": "BOLÍVAR",
       "anio": "2025",
-      "media_mm": 8.13,
+      "media_mm": 8.14,
       "maxima_mm": 18.02,
       "cobertura_valida_pct": 100.0,
       "celdas": 128
@@ -160,7 +160,7 @@
       "canton": "LA MANÁ",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 17.95,
+      "media_mm": 18.07,
       "maxima_mm": 26.44,
       "cobertura_valida_pct": 100.0,
       "celdas": 54
@@ -170,7 +170,7 @@
       "canton": "PANGUA",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 3.14,
+      "media_mm": 3.56,
       "maxima_mm": 17.36,
       "cobertura_valida_pct": 100.0,
       "celdas": 56
@@ -180,7 +180,7 @@
       "canton": "PUJILÍ",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 2.71,
+      "media_mm": 2.82,
       "maxima_mm": 19.44,
       "cobertura_valida_pct": 100.0,
       "celdas": 98
@@ -520,7 +520,7 @@
       "canton": "QUEVEDO",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 18.6,
+      "media_mm": 18.9,
       "maxima_mm": 26.63,
       "cobertura_valida_pct": 100.0,
       "celdas": 37
@@ -570,7 +570,7 @@
       "canton": "BUENA FE",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 19.54,
+      "media_mm": 19.6,
       "maxima_mm": 34.6,
       "cobertura_valida_pct": 100.0,
       "celdas": 53
@@ -580,7 +580,7 @@
       "canton": "VALENCIA",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 17.51,
+      "media_mm": 17.83,
       "maxima_mm": 34.6,
       "cobertura_valida_pct": 100.0,
       "celdas": 72
@@ -600,7 +600,7 @@
       "canton": "QUINSALOMA",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 13.48,
+      "media_mm": 13.53,
       "maxima_mm": 25.82,
       "cobertura_valida_pct": 100.0,
       "celdas": 32
@@ -620,7 +620,7 @@
       "canton": "CHONE",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 9.7,
+      "media_mm": 9.71,
       "maxima_mm": 31.25,
       "cobertura_valida_pct": 100.0,
       "celdas": 221
@@ -630,8 +630,8 @@
       "canton": "EL CARMEN",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 13.07,
-      "maxima_mm": 25.58,
+      "media_mm": 13.09,
+      "maxima_mm": 25.62,
       "cobertura_valida_pct": 100.0,
       "celdas": 123
     },
@@ -720,8 +720,8 @@
       "canton": "SANTO DOMINGO",
       "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
       "anio": "2025",
-      "media_mm": 11.84,
-      "maxima_mm": 22.59,
+      "media_mm": 12.42,
+      "maxima_mm": 22.87,
       "cobertura_valida_pct": 100.0,
       "celdas": 226
     },
@@ -759,7 +759,8 @@
     "pdirnow1h26120607.bin.gz",
     "pdirnow1h26120608.bin.gz",
     "pdirnow1h26120609.bin.gz",
-    "pdirnow1h26120610.bin.gz"
+    "pdirnow1h26120610.bin.gz",
+    "pdirnow1h26120611.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -876,6 +877,11 @@
       "archivo": "pdirnow1h26120610.bin.gz",
       "horas": 1,
       "inicio": "2026-12-06T10:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26120611.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-06T11:00:00+00:00"
     }
   ],
   "recuperados_3h": [],
