@@ -1,15 +1,15 @@
 {
-  "fuente": "ecmwf",
-  "estado": "error",
-  "intento": "2026-12-06T15:13:41.969546-05:00",
-  "inicializacion": "2026-12-04T12:00:00.000Z",
-  "corrida_anterior": true,
+  "fuente": "ECMWF IFS",
+  "estado": "completo",
+  "intento": "2026-12-06T17:09:04.902851-05:00",
+  "inicializacion": "2026-12-06T12:00:00.000Z",
+  "corrida_anterior": false,
   "periodos": [
-    "20261204T1200Z_20261206T1200Z",
-    "20261204T1200Z_20261207T1200Z",
-    "20261204T1200Z_20261208T1200Z",
-    "20261204T1200Z_20261209T1200Z",
-    "20261204T1200Z_20261210T1200Z"
+    "20261206T1200Z_20261208T1200Z",
+    "20261206T1200Z_20261209T1200Z",
+    "20261206T1200Z_20261210T1200Z",
+    "20261206T1200Z_20261211T1200Z",
+    "20261206T1200Z_20261212T1200Z"
   ],
-  "mensaje": "Error durante la actualizacion; se conserva el ultimo periodo completo. Revisar Actions."
+  "mensaje": "Cinco periodos 07h00-07h00 Ecuador."
 }
