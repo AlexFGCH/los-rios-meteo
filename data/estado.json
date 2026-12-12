@@ -1,7 +1,8 @@
 {
   "fuente": "NASA GPM IMERG Early",
-  "intento": "2026-12-11T23:52:38.072487-05:00",
-  "fecha_fin_solicitada": "2026-12-11",
+  "intento": "2026-12-12T11:44:31.984401-05:00",
+  "fecha_fin_solicitada": "2026-12-12",
   "estado": "completo",
-  "mensaje": "Periodo completo; simbologia Jenks actualizada."
+  "mensaje": "48 intervalos procesados.",
+  "fecha_fin": "2026-12-12"
 }
