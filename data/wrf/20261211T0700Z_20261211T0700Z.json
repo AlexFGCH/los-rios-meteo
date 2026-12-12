@@ -7,7 +7,7 @@
   "fecha_fin": "2026-12-11",
   "fecha_servicio": "2026-12-11T07:00:00.000Z",
   "inicializacion": "2026-12-11T07:00:00.000Z",
-  "generado": "2026-12-11T21:59:30.764843-05:00",
+  "generado": "2026-12-11T23:53:23.134993-05:00",
   "intervalos": 1,
   "unidad": "mm",
   "convencion_temporal": "Producto diario. Extremos horarios del acumulado pendientes de confirmar; TIME no se interpreta como inicio ni fin local.",
