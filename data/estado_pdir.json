@@ -1,7 +1,12 @@
 {
   "fuente": "PDIR-Now CHRS",
-  "intento": "2026-12-15T22:59:51.144978-05:00",
-  "fecha_fin_solicitada": "2026-12-15",
-  "estado": "completo",
-  "mensaje": "24 intervalos completos; simbologia actualizada."
+  "intento": "2026-12-16T06:00:53.043193-05:00",
+  "fecha_fin_solicitada": "2026-12-16",
+  "estado": "pendiente",
+  "mensaje": "Disponibles 4/24 horas consecutivas; se requieren al menos 22. Se conserva el ultimo resultado.",
+  "faltantes": [
+    "pdirnow1h26121516.bin.gz"
+  ],
+  "horas_acumuladas": 4,
+  "fin_continuo": "2026-12-15T11:00:00-05:00"
 }
