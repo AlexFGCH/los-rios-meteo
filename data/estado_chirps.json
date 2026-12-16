@@ -1,8 +1,8 @@
 {
-  "fuente": "chirps",
-  "estado": "error",
-  "intento": "2026-12-16T10:53:58.637851-05:00",
+  "fuente": "CHIRPS v3 SAT",
+  "estado": "completo",
+  "intento": "2026-12-16T11:55:46.750921-05:00",
   "fecha_producto": "2026-12-10",
   "estado_producto": "preliminar",
-  "mensaje": "Error durante la actualizacion; se conserva el ultimo periodo completo. Revisar Actions."
+  "mensaje": "Ultima fecha publicada por CHC. Acumulado diario con etiqueta UTC, no 07h00-07h00 Ecuador."
 }
