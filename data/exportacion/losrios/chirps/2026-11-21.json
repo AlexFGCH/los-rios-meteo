@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "firma": "55397fb4c5b4276d808810dde3576ee2123b20049899b980284edf498e31c4f8",
+  "firma": "e97fcc32e1b3246e6920dd19497a89178865ac2ef85713bf1aefcaa6cccd5834",
   "fuente": "chirps",
   "ambito": "losrios",
   "unidad": "mm",
-  "original_generado": "2026-11-27T13:56:47.588376-05:00",
-  "generado": "2026-11-27T18:58:15.822224+00:00",
+  "original_generado": "2026-12-17T09:59:25.905881-05:00",
+  "generado": "2026-12-17T15:01:13.280507+00:00",
   "imagen": "data/exportacion/losrios/chirps/2026-11-21.png",
   "bounds": [
     [
@@ -26,17 +26,17 @@
     "rangos": [
       "0.00–2.89",
       ">2.89–6.35",
-      ">6.35–11.19",
-      ">11.19–16.68",
-      ">16.68–23.57"
+      ">6.35–10.63",
+      ">10.63–17.05",
+      ">17.05–25.82"
     ],
     "limites": [
       0.0,
       2.888,
-      6.348,
-      11.186,
-      16.678,
-      23.57
+      6.347,
+      10.633,
+      17.051,
+      25.816
     ],
     "colores": [
       "#2892c7",
@@ -47,8 +47,8 @@
     ]
   },
   "minima_mm": 0.0,
-  "maxima_mm": 23.57,
-  "maxima_tabla_mm": 23.57,
+  "maxima_mm": 25.816,
+  "maxima_tabla_mm": 25.82,
   "celdas_validas": 310,
   "metodo_mascara": "Celdas nativas validas con interseccion de area positiva con los 13 cantones originales de Los Rios."
 }

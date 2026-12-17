@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "firma": "618594dd870dde9ee42d9200a2f6a7838652cd7013478904ebe111a59ebe820d",
+  "firma": "a7c06bdf4bd4a8c12e5de975ea6fafb7a31df7477b9ae259088998b8dc1a1787",
   "fuente": "chirps",
   "ambito": "losrios",
   "unidad": "mm",
-  "original_generado": "2026-11-25T15:43:07.609808-05:00",
-  "generado": "2026-11-26T20:24:19.641280+00:00",
+  "original_generado": "2026-12-17T09:59:14.763356-05:00",
+  "generado": "2026-12-17T15:01:13.450073+00:00",
   "imagen": "data/exportacion/losrios/chirps/2026-11-20.png",
   "bounds": [
     [
@@ -24,18 +24,18 @@
     "titulo": "Acumulado estimado (mm)",
     "ambito": "Provincia de Los Rios",
     "rangos": [
-      "7.04–23.02",
-      ">23.02–33.96",
-      ">33.96–42.73",
-      ">42.73–55.47",
-      ">55.47–85.77"
+      "7.13–25.47",
+      ">25.47–36.38",
+      ">36.38–47.34",
+      ">47.34–60.31",
+      ">60.31–85.77"
     ],
     "limites": [
-      7.038,
-      23.017,
-      33.96,
-      42.735,
-      55.469,
+      7.129,
+      25.474,
+      36.383,
+      47.342,
+      60.314,
       85.766
     ],
     "colores": [
@@ -46,7 +46,7 @@
       "#e81014"
     ]
   },
-  "minima_mm": 7.038,
+  "minima_mm": 7.129,
   "maxima_mm": 85.766,
   "maxima_tabla_mm": 85.77,
   "celdas_validas": 310,
