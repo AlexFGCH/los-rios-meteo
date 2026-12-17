@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "firma": "a8cdedeb8df8d588c39c65d300c8e3c3256738bf5c1dab34ba18c1144b3fe365",
+  "fuente": "chirps",
+  "ambito": "losrios",
+  "unidad": "mm",
+  "original_generado": "2026-12-17T14:53:43.445457-05:00",
+  "generado": "2026-12-17T19:56:12.688929+00:00",
+  "imagen": "data/exportacion/losrios/chirps/2026-12-12.png",
+  "bounds": [
+    [
+      -2.800000935792923,
+      -80.59999851882458
+    ],
+    [
+      0.14999910816550255,
+      -78.2999984845519
+    ]
+  ],
+  "leyenda": {
+    "metodo": "Natural Breaks (Jenks)",
+    "categorias": 5,
+    "categorias_solicitadas": 5,
+    "titulo": "Acumulado estimado (mm)",
+    "ambito": "Provincia de Los Rios",
+    "rangos": [
+      "0.08–16.94",
+      ">16.94–36.50",
+      ">36.50–60.69",
+      ">60.69–88.44",
+      ">88.44–124.12"
+    ],
+    "limites": [
+      0.083,
+      16.938,
+      36.497,
+      60.693,
+      88.436,
+      124.124
+    ],
+    "colores": [
+      "#2892c7",
+      "#a0c29b",
+      "#fafa64",
+      "#fa8d34",
+      "#e81014"
+    ]
+  },
+  "minima_mm": 0.083,
+  "maxima_mm": 124.124,
+  "maxima_tabla_mm": 124.12,
+  "celdas_validas": 310,
+  "metodo_mascara": "Celdas nativas validas con interseccion de area positiva con los 13 cantones originales de Los Rios."
+}

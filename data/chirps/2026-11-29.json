@@ -1,12 +1,12 @@
 {
-  "fuente": "CHIRPS v3 SAT preliminar",
+  "fuente": "CHIRPS v3 SAT final",
   "fecha_fin": "2026-11-29",
   "fecha_producto": "2026-11-29",
-  "estado_producto": "preliminar",
+  "estado_producto": "final",
   "convencion_temporal": "Etiqueta diaria UTC de desagregacion; no equivale a 07h00-07h00 Ecuador.",
   "inicio": "2026-11-29T00:00:00+00:00",
   "fin": "2026-11-30T00:00:00+00:00",
-  "generado": "2026-12-02T13:11:25.323178-05:00",
+  "generado": "2026-12-17T14:54:27.076931-05:00",
   "intervalos": 1,
   "unidad": "mm",
   "bounds": [
@@ -30,19 +30,19 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–2.35",
-      ">2.35–8.31",
-      ">8.31–17.48",
-      ">17.48–28.16",
-      ">28.16–46.11"
+      "0.00–2.63",
+      ">2.63–9.01",
+      ">9.01–19.79",
+      ">19.79–34.15",
+      ">34.15–54.13"
     ],
     "limites": [
       0.0,
-      2.353,
-      8.309,
-      17.483,
-      28.165,
-      46.106
+      2.631,
+      9.006,
+      19.786,
+      34.148,
+      54.127
     ],
     "colores": [
       "#2892c7",
@@ -69,8 +69,8 @@
       "canton": "CHILLANES",
       "provincia": "BOLÍVAR",
       "anio": "2025",
-      "media_mm": 0.48,
-      "maxima_mm": 2.11,
+      "media_mm": 0.53,
+      "maxima_mm": 2.34,
       "cobertura_valida_pct": 100.0,
       "celdas": 34
     },
@@ -129,8 +129,8 @@
       "canton": "CAÑAR",
       "provincia": "CAÑAR",
       "anio": "2025",
-      "media_mm": 1.4,
-      "maxima_mm": 6.1,
+      "media_mm": 2.16,
+      "maxima_mm": 9.24,
       "cobertura_valida_pct": 100.0,
       "celdas": 94
     },
@@ -139,8 +139,8 @@
       "canton": "EL TAMBO",
       "provincia": "CAÑAR",
       "anio": "2025",
-      "media_mm": 2.13,
-      "maxima_mm": 3.24,
+      "media_mm": 3.5,
+      "maxima_mm": 5.26,
       "cobertura_valida_pct": 100.0,
       "celdas": 7
     },
@@ -149,8 +149,8 @@
       "canton": "SUSCAL",
       "provincia": "CAÑAR",
       "anio": "2025",
-      "media_mm": 4.28,
-      "maxima_mm": 5.07,
+      "media_mm": 7.2,
+      "maxima_mm": 8.2,
       "cobertura_valida_pct": 100.0,
       "celdas": 6
     },
@@ -159,8 +159,8 @@
       "canton": "LA MANÁ",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 3.4,
-      "maxima_mm": 10.17,
+      "media_mm": 3.48,
+      "maxima_mm": 10.19,
       "cobertura_valida_pct": 100.0,
       "celdas": 38
     },
@@ -169,7 +169,7 @@
       "canton": "PANGUA",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 5.13,
+      "media_mm": 5.15,
       "maxima_mm": 12.37,
       "cobertura_valida_pct": 100.0,
       "celdas": 42
@@ -179,8 +179,8 @@
       "canton": "PUJILÍ",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 0.94,
-      "maxima_mm": 4.03,
+      "media_mm": 0.96,
+      "maxima_mm": 4.08,
       "cobertura_valida_pct": 100.0,
       "celdas": 67
     },
@@ -199,8 +199,8 @@
       "canton": "SIGCHOS",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 5.36,
-      "maxima_mm": 25.0,
+      "media_mm": 5.88,
+      "maxima_mm": 27.37,
       "cobertura_valida_pct": 100.0,
       "celdas": 68
     },
@@ -219,8 +219,8 @@
       "canton": "ALAUSÍ",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 0.25,
-      "maxima_mm": 4.45,
+      "media_mm": 0.33,
+      "maxima_mm": 6.04,
       "cobertura_valida_pct": 100.0,
       "celdas": 61
     },
@@ -249,8 +249,8 @@
       "canton": "CHUNCHI",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 2.05,
-      "maxima_mm": 5.63,
+      "media_mm": 3.01,
+      "maxima_mm": 8.46,
       "cobertura_valida_pct": 100.0,
       "celdas": 19
     },
@@ -259,7 +259,7 @@
       "canton": "GUAMOTE",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 0.24,
+      "media_mm": 0.25,
       "maxima_mm": 2.84,
       "cobertura_valida_pct": 100.0,
       "celdas": 62
@@ -280,7 +280,7 @@
       "provincia": "CHIMBORAZO",
       "anio": "2025",
       "media_mm": 0.01,
-      "maxima_mm": 0.11,
+      "maxima_mm": 0.15,
       "cobertura_valida_pct": 100.0,
       "celdas": 23
     },
@@ -289,8 +289,8 @@
       "canton": "CUMANDÁ",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 1.31,
-      "maxima_mm": 3.27,
+      "media_mm": 1.49,
+      "maxima_mm": 3.77,
       "cobertura_valida_pct": 100.0,
       "celdas": 18
     },
@@ -299,8 +299,8 @@
       "canton": "ALFREDO BAQUERIZO MORENO (JUJÁN)",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 1.78,
-      "maxima_mm": 4.08,
+      "media_mm": 1.94,
+      "maxima_mm": 4.66,
       "cobertura_valida_pct": 100.0,
       "celdas": 17
     },
@@ -349,8 +349,8 @@
       "canton": "EL TRIUNFO",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 2.9,
-      "maxima_mm": 5.9,
+      "media_mm": 3.81,
+      "maxima_mm": 8.14,
       "cobertura_valida_pct": 100.0,
       "celdas": 36
     },
@@ -359,8 +359,8 @@
       "canton": "MILAGRO",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 5.33,
-      "maxima_mm": 7.68,
+      "media_mm": 6.67,
+      "maxima_mm": 9.2,
       "cobertura_valida_pct": 100.0,
       "celdas": 25
     },
@@ -369,8 +369,8 @@
       "canton": "NARANJITO",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 3.68,
-      "maxima_mm": 4.69,
+      "media_mm": 4.6,
+      "maxima_mm": 6.11,
       "cobertura_valida_pct": 100.0,
       "celdas": 16
     },
@@ -389,8 +389,8 @@
       "canton": "SAMBORONDÓN",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 2.08,
-      "maxima_mm": 5.42,
+      "media_mm": 2.17,
+      "maxima_mm": 6.08,
       "cobertura_valida_pct": 100.0,
       "celdas": 22
     },
@@ -419,8 +419,8 @@
       "canton": "SAN JACINTO DE YAGUACHI",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 4.78,
-      "maxima_mm": 7.68,
+      "media_mm": 5.84,
+      "maxima_mm": 9.2,
       "cobertura_valida_pct": 100.0,
       "celdas": 36
     },
@@ -429,8 +429,8 @@
       "canton": "SIMÓN BOLÍVAR",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 2.96,
-      "maxima_mm": 5.0,
+      "media_mm": 3.5,
+      "maxima_mm": 6.3,
       "cobertura_valida_pct": 100.0,
       "celdas": 22
     },
@@ -439,8 +439,8 @@
       "canton": "CORONEL MARCELINO MARIDUEÑA",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 2.74,
-      "maxima_mm": 4.76,
+      "media_mm": 3.42,
+      "maxima_mm": 6.37,
       "cobertura_valida_pct": 100.0,
       "celdas": 18
     },
@@ -469,8 +469,8 @@
       "canton": "GENERAL  ANTONIO ELIZALDE",
       "provincia": "GUAYAS",
       "anio": "2025",
-      "media_mm": 2.25,
-      "maxima_mm": 2.95,
+      "media_mm": 2.47,
+      "maxima_mm": 3.28,
       "cobertura_valida_pct": 100.0,
       "celdas": 10
     },
@@ -479,8 +479,8 @@
       "canton": "BABAHOYO",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 0.67,
-      "maxima_mm": 3.39,
+      "media_mm": 0.7,
+      "maxima_mm": 3.82,
       "cobertura_valida_pct": 100.0,
       "celdas": 61
     },
@@ -499,7 +499,7 @@
       "canton": "MONTALVO",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 0.7,
+      "media_mm": 0.71,
       "maxima_mm": 1.66,
       "cobertura_valida_pct": 100.0,
       "celdas": 25
@@ -569,7 +569,7 @@
       "canton": "BUENA FE",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 10.7,
+      "media_mm": 10.71,
       "maxima_mm": 28.09,
       "cobertura_valida_pct": 100.0,
       "celdas": 40
@@ -579,7 +579,7 @@
       "canton": "VALENCIA",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 11.24,
+      "media_mm": 11.38,
       "maxima_mm": 23.3,
       "cobertura_valida_pct": 100.0,
       "celdas": 52
@@ -620,7 +620,7 @@
       "provincia": "MANABÍ",
       "anio": "2025",
       "media_mm": 0.39,
-      "maxima_mm": 5.81,
+      "maxima_mm": 5.76,
       "cobertura_valida_pct": 100.0,
       "celdas": 153
     },
@@ -629,8 +629,8 @@
       "canton": "EL CARMEN",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 2.07,
-      "maxima_mm": 11.56,
+      "media_mm": 2.06,
+      "maxima_mm": 11.7,
       "cobertura_valida_pct": 100.0,
       "celdas": 85
     },
@@ -639,8 +639,8 @@
       "canton": "FLAVIO ALFARO",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 0.61,
-      "maxima_mm": 5.8,
+      "media_mm": 0.6,
+      "maxima_mm": 5.73,
       "cobertura_valida_pct": 100.0,
       "celdas": 64
     },
@@ -719,8 +719,8 @@
       "canton": "SANTO DOMINGO",
       "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
       "anio": "2025",
-      "media_mm": 15.32,
-      "maxima_mm": 46.11,
+      "media_mm": 16.9,
+      "maxima_mm": 54.13,
       "cobertura_valida_pct": 100.0,
       "celdas": 149
     },
@@ -729,13 +729,13 @@
       "canton": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "provincia": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "anio": "2025",
-      "media_mm": 1.07,
-      "maxima_mm": 2.83,
+      "media_mm": 1.63,
+      "maxima_mm": 4.38,
       "cobertura_valida_pct": 100.0,
       "celdas": 33
     }
   ],
   "originales": [
-    "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/prelim/sat/2026/chirps-v3.0.prelim.2026.11.29.tif"
+    "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/2026/chirps-v3.0.sat.2026.11.29.tif"
   ]
 }
