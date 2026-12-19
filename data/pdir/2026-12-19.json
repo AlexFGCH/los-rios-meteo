@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-19",
   "inicio": "2026-12-18T07:00:00-05:00",
-  "fin": "2026-12-19T06:00:00-05:00",
-  "generado": "2026-12-19T06:14:09.834500-05:00",
+  "fin": "2026-12-19T07:00:00-05:00",
+  "generado": "2026-12-19T07:59:11.846396-05:00",
   "producto": "pdir",
-  "estado_acumulado": "parcial",
-  "horas_acumuladas": 23,
+  "estado_acumulado": "completo",
+  "horas_acumuladas": 24,
   "fin_objetivo": "2026-12-19T07:00:00-05:00",
-  "intervalos": 23,
+  "intervalos": 24,
   "unidad": "mm",
   "bounds": [
     [
@@ -31,15 +31,15 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–21.53",
-      ">21.53–45.56",
+      "0.00–21.57",
+      ">21.57–45.56",
       ">45.56–79.80",
       ">79.80–121.42",
       ">121.42–204.25"
     ],
     "limites": [
       0.0,
-      21.53,
+      21.57,
       45.56,
       79.8,
       121.42,
@@ -210,7 +210,7 @@
       "canton": "RIOBAMBA",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 13.13,
+      "media_mm": 13.58,
       "maxima_mm": 29.97,
       "cobertura_valida_pct": 100.0,
       "celdas": 85
@@ -220,7 +220,7 @@
       "canton": "ALAUSÍ",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 23.76,
+      "media_mm": 23.8,
       "maxima_mm": 54.9,
       "cobertura_valida_pct": 100.0,
       "celdas": 88
@@ -240,8 +240,8 @@
       "canton": "CHAMBO",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 16.96,
-      "maxima_mm": 21.44,
+      "media_mm": 18.28,
+      "maxima_mm": 23.2,
       "cobertura_valida_pct": 100.0,
       "celdas": 18
     },
@@ -260,7 +260,7 @@
       "canton": "GUAMOTE",
       "provincia": "CHIMBORAZO",
       "anio": "2025",
-      "media_mm": 15.78,
+      "media_mm": 15.9,
       "maxima_mm": 26.07,
       "cobertura_valida_pct": 100.0,
       "celdas": 90
@@ -730,8 +730,8 @@
       "canton": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "provincia": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "anio": "2025",
-      "media_mm": 5.47,
-      "maxima_mm": 19.79,
+      "media_mm": 5.83,
+      "maxima_mm": 20.74,
       "cobertura_valida_pct": 100.0,
       "celdas": 48
     }
@@ -759,7 +759,8 @@
     "pdirnow1h26121907.bin.gz",
     "pdirnow1h26121908.bin.gz",
     "pdirnow1h26121909.bin.gz",
-    "pdirnow1h26121910.bin.gz"
+    "pdirnow1h26121910.bin.gz",
+    "pdirnow1h26121911.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -876,6 +877,11 @@
       "archivo": "pdirnow1h26121910.bin.gz",
       "horas": 1,
       "inicio": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26121911.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-19T11:00:00+00:00"
     }
   ],
   "recuperados_3h": [],
