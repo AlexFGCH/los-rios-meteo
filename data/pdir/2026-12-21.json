@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-21",
   "inicio": "2026-12-20T07:00:00-05:00",
-  "fin": "2026-12-21T05:00:00-05:00",
-  "generado": "2026-12-21T06:02:04.782909-05:00",
+  "fin": "2026-12-21T06:00:00-05:00",
+  "generado": "2026-12-21T06:57:23.109327-05:00",
   "producto": "pdir",
   "estado_acumulado": "parcial",
-  "horas_acumuladas": 22,
+  "horas_acumuladas": 23,
   "fin_objetivo": "2026-12-21T07:00:00-05:00",
-  "intervalos": 22,
+  "intervalos": 23,
   "unidad": "mm",
   "bounds": [
     [
@@ -758,7 +758,8 @@
     "pdirnow1h26122106.bin.gz",
     "pdirnow1h26122107.bin.gz",
     "pdirnow1h26122108.bin.gz",
-    "pdirnow1h26122109.bin.gz"
+    "pdirnow1h26122109.bin.gz",
+    "pdirnow1h26122110.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -870,6 +871,11 @@
       "archivo": "pdirnow1h26122109.bin.gz",
       "horas": 1,
       "inicio": "2026-12-21T09:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26122110.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-21T10:00:00+00:00"
     }
   ],
   "recuperados_3h": [],

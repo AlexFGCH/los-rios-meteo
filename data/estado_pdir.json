@@ -1,12 +1,12 @@
 {
   "fuente": "PDIR-Now CHRS",
-  "intento": "2026-12-21T06:02:04.782909-05:00",
+  "intento": "2026-12-21T06:57:23.109327-05:00",
   "fecha_fin_solicitada": "2026-12-21",
   "estado": "parcial",
-  "mensaje": "Parcial: 22/24 horas procesadas.",
+  "mensaje": "Parcial: 23/24 horas procesadas.",
   "fecha_fin": "2026-12-21",
-  "horas_acumuladas": 22,
+  "horas_acumuladas": 23,
   "inicio": "2026-12-20T07:00:00-05:00",
-  "fin": "2026-12-21T05:00:00-05:00",
+  "fin": "2026-12-21T06:00:00-05:00",
   "recuperados_3h": []
 }
