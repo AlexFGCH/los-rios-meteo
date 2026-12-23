@@ -1,7 +1,7 @@
 {
   "fuente": "ECMWF IFS",
   "estado": "completo",
-  "intento": "2026-12-23T06:55:38.416411-05:00",
+  "intento": "2026-12-23T08:17:54.285791-05:00",
   "inicializacion": "2026-12-22T12:00:00.000Z",
   "corrida_anterior": true,
   "periodos": [

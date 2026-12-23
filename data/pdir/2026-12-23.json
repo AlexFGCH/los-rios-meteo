@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-23",
   "inicio": "2026-12-22T07:00:00-05:00",
-  "fin": "2026-12-23T06:00:00-05:00",
-  "generado": "2026-12-23T06:54:38.040786-05:00",
+  "fin": "2026-12-23T07:00:00-05:00",
+  "generado": "2026-12-23T08:16:20.680441-05:00",
   "producto": "pdir",
-  "estado_acumulado": "parcial",
-  "horas_acumuladas": 23,
+  "estado_acumulado": "completo",
+  "horas_acumuladas": 24,
   "fin_objetivo": "2026-12-23T07:00:00-05:00",
-  "intervalos": 23,
+  "intervalos": 24,
   "unidad": "mm",
   "bounds": [
     [
@@ -31,15 +31,15 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–7.48",
-      ">7.48–17.85",
+      "0.00–7.40",
+      ">7.40–17.85",
       ">17.85–31.26",
       ">31.26–49.53",
       ">49.53–82.37"
     ],
     "limites": [
       0.0,
-      7.48,
+      7.4,
       17.85,
       31.26,
       49.53,
@@ -660,8 +660,8 @@
       "canton": "SANTA ANA",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 10.61,
-      "maxima_mm": 26.88,
+      "media_mm": 11.03,
+      "maxima_mm": 28.18,
       "cobertura_valida_pct": 100.0,
       "celdas": 75
     },
@@ -759,7 +759,8 @@
     "pdirnow1h26122307.bin.gz",
     "pdirnow1h26122308.bin.gz",
     "pdirnow1h26122309.bin.gz",
-    "pdirnow1h26122310.bin.gz"
+    "pdirnow1h26122310.bin.gz",
+    "pdirnow1h26122311.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -876,6 +877,11 @@
       "archivo": "pdirnow1h26122310.bin.gz",
       "horas": 1,
       "inicio": "2026-12-23T10:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26122311.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-23T11:00:00+00:00"
     }
   ],
   "recuperados_3h": [],
