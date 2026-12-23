@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-23",
   "inicio": "2026-12-22T07:00:00-05:00",
-  "fin": "2026-12-23T05:00:00-05:00",
-  "generado": "2026-12-23T05:57:57.437009-05:00",
+  "fin": "2026-12-23T06:00:00-05:00",
+  "generado": "2026-12-23T06:54:38.040786-05:00",
   "producto": "pdir",
   "estado_acumulado": "parcial",
-  "horas_acumuladas": 22,
+  "horas_acumuladas": 23,
   "fin_objetivo": "2026-12-23T07:00:00-05:00",
-  "intervalos": 22,
+  "intervalos": 23,
   "unidad": "mm",
   "bounds": [
     [
@@ -660,7 +660,7 @@
       "canton": "SANTA ANA",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 10.53,
+      "media_mm": 10.61,
       "maxima_mm": 26.88,
       "cobertura_valida_pct": 100.0,
       "celdas": 75
@@ -730,7 +730,7 @@
       "canton": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "provincia": "ZONA EN ESTUDIO: JUVAL (CAÑAR-CHIMBORAZO)",
       "anio": "2025",
-      "media_mm": 12.66,
+      "media_mm": 12.74,
       "maxima_mm": 24.88,
       "cobertura_valida_pct": 100.0,
       "celdas": 48
@@ -758,7 +758,8 @@
     "pdirnow1h26122306.bin.gz",
     "pdirnow1h26122307.bin.gz",
     "pdirnow1h26122308.bin.gz",
-    "pdirnow1h26122309.bin.gz"
+    "pdirnow1h26122309.bin.gz",
+    "pdirnow1h26122310.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -870,6 +871,11 @@
       "archivo": "pdirnow1h26122309.bin.gz",
       "horas": 1,
       "inicio": "2026-12-23T09:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26122310.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-23T10:00:00+00:00"
     }
   ],
   "recuperados_3h": [],
