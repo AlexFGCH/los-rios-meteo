@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "firma": "58ec915fe4b1d1a3b0b0d99cdf30b75124b2459ec1f955845100ee8eb579cc77",
+  "firma": "96fedf7b54f3ed2f016c0f5fe823015d6e822973fb3bbc0dda8b023dbc0ae037",
   "fuente": "pdir",
   "ambito": "losrios",
   "unidad": "mm",
-  "original_generado": "2026-12-24T06:56:21.715880-05:00",
-  "generado": "2026-12-24T11:58:07.497887+00:00",
+  "original_generado": "2026-12-24T08:14:53.409871-05:00",
+  "generado": "2026-12-24T13:16:42.023725+00:00",
   "imagen": "data/exportacion/losrios/pdir/2026-12-24.png",
   "bounds": [
     [
@@ -24,19 +24,19 @@
     "titulo": "Acumulado estimado (mm)",
     "ambito": "Provincia de Los Rios",
     "rangos": [
-      "0.00–0.87",
-      ">0.87–3.02",
-      ">3.02–6.58",
-      ">6.58–10.90",
-      ">10.90–14.66"
+      "0.00–1.20",
+      ">1.20–4.29",
+      ">4.29–8.89",
+      ">8.89–15.04",
+      ">15.04–22.74"
     ],
     "limites": [
       0.0,
-      0.87,
-      3.02,
-      6.58,
-      10.9,
-      14.66
+      1.2,
+      4.29,
+      8.89,
+      15.04,
+      22.74
     ],
     "colores": [
       "#2892c7",
@@ -47,8 +47,8 @@
     ]
   },
   "minima_mm": 0.0,
-  "maxima_mm": 14.66,
-  "maxima_tabla_mm": 14.66,
+  "maxima_mm": 22.74,
+  "maxima_tabla_mm": 22.74,
   "celdas_validas": 451,
   "metodo_mascara": "Celdas nativas validas con interseccion de area positiva con los 13 cantones originales de Los Rios."
 }

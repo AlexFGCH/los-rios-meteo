@@ -2,13 +2,13 @@
   "fuente": "PDIR-Now CHRS",
   "fecha_fin": "2026-12-24",
   "inicio": "2026-12-23T07:00:00-05:00",
-  "fin": "2026-12-24T06:00:00-05:00",
-  "generado": "2026-12-24T06:56:21.715880-05:00",
+  "fin": "2026-12-24T07:00:00-05:00",
+  "generado": "2026-12-24T08:14:53.409871-05:00",
   "producto": "pdir",
-  "estado_acumulado": "parcial",
-  "horas_acumuladas": 23,
+  "estado_acumulado": "completo",
+  "horas_acumuladas": 24,
   "fin_objetivo": "2026-12-24T07:00:00-05:00",
-  "intervalos": 23,
+  "intervalos": 24,
   "unidad": "mm",
   "bounds": [
     [
@@ -31,18 +31,18 @@
     "categorias": 5,
     "titulo": "Acumulado estimado (mm). Jenks por raster; no son niveles de amenaza INAMHI.",
     "rangos": [
-      "0.00–1.74",
-      ">1.74–6.28",
-      ">6.28–12.35",
-      ">12.35–21.24",
-      ">21.24–34.14"
+      "0.00–2.09",
+      ">2.09–7.53",
+      ">7.53–14.84",
+      ">14.84–22.74",
+      ">22.74–34.14"
     ],
     "limites": [
       0.0,
-      1.74,
-      6.28,
-      12.35,
-      21.24,
+      2.09,
+      7.53,
+      14.84,
+      22.74,
       34.14
     ],
     "colores": [
@@ -200,8 +200,8 @@
       "canton": "SIGCHOS",
       "provincia": "COTOPAXI",
       "anio": "2025",
-      "media_mm": 0.08,
-      "maxima_mm": 10.3,
+      "media_mm": 0.14,
+      "maxima_mm": 11.37,
       "cobertura_valida_pct": 100.0,
       "celdas": 96
     },
@@ -570,8 +570,8 @@
       "canton": "BUENA FE",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 3.22,
-      "maxima_mm": 14.66,
+      "media_mm": 5.0,
+      "maxima_mm": 22.74,
       "cobertura_valida_pct": 100.0,
       "celdas": 53
     },
@@ -580,8 +580,8 @@
       "canton": "VALENCIA",
       "provincia": "LOS RÍOS",
       "anio": "2025",
-      "media_mm": 1.27,
-      "maxima_mm": 10.25,
+      "media_mm": 1.4,
+      "maxima_mm": 12.84,
       "cobertura_valida_pct": 100.0,
       "celdas": 72
     },
@@ -630,8 +630,8 @@
       "canton": "EL CARMEN",
       "provincia": "MANABÍ",
       "anio": "2025",
-      "media_mm": 3.31,
-      "maxima_mm": 14.66,
+      "media_mm": 6.48,
+      "maxima_mm": 32.87,
       "cobertura_valida_pct": 100.0,
       "celdas": 123
     },
@@ -720,7 +720,7 @@
       "canton": "SANTO DOMINGO",
       "provincia": "SANTO DOMINGO DE LOS TSÁCHILAS",
       "anio": "2025",
-      "media_mm": 6.48,
+      "media_mm": 8.46,
       "maxima_mm": 34.14,
       "cobertura_valida_pct": 100.0,
       "celdas": 226
@@ -759,7 +759,8 @@
     "pdirnow1h26122407.bin.gz",
     "pdirnow1h26122408.bin.gz",
     "pdirnow1h26122409.bin.gz",
-    "pdirnow1h26122410.bin.gz"
+    "pdirnow1h26122410.bin.gz",
+    "pdirnow1h26122411.bin.gz"
   ],
   "intervalos_fuente": [
     {
@@ -876,6 +877,11 @@
       "archivo": "pdirnow1h26122410.bin.gz",
       "horas": 1,
       "inicio": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "archivo": "pdirnow1h26122411.bin.gz",
+      "horas": 1,
+      "inicio": "2026-12-24T11:00:00+00:00"
     }
   ],
   "recuperados_3h": [],
