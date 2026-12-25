@@ -1,9 +1,9 @@
 {
   "fuente": "ECMWF IFS",
   "estado": "completo",
-  "intento": "2026-12-24T23:15:04.803647-05:00",
+  "intento": "2026-12-25T05:58:35.288271-05:00",
   "inicializacion": "2026-12-24T12:00:00.000Z",
-  "corrida_anterior": false,
+  "corrida_anterior": true,
   "periodos": [
     "20261224T1200Z_20261226T1200Z",
     "20261224T1200Z_20261227T1200Z",
@@ -11,5 +11,5 @@
     "20261224T1200Z_20261229T1200Z",
     "20261224T1200Z_20261230T1200Z"
   ],
-  "mensaje": "Cinco periodos 07h00-07h00 Ecuador."
+  "mensaje": "Cinco periodos 07h00-07h00 Ecuador. Se usa la corrida completa anterior; comprobar vigencias."
 }
