@@ -1,7 +1,7 @@
 {
   "fuente": "chirps",
   "estado": "error",
-  "intento": "2026-12-25T22:08:17.264804-05:00",
+  "intento": "2026-12-26T05:18:14.670532-05:00",
   "fecha_producto": "2026-12-15",
   "estado_producto": "preliminar",
   "mensaje": "Error durante la actualizacion; se conserva el ultimo periodo completo. Revisar Actions."
