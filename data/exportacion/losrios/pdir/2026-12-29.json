@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "firma": "b39c91c383ec69e4e228d8b0f73d0a5857d272f34ccc97e786aa41d4af3fefb7",
+  "fuente": "pdir",
+  "ambito": "losrios",
+  "unidad": "mm",
+  "original_generado": "2026-12-29T13:04:34.584838-05:00",
+  "generado": "2026-12-29T18:06:06.051455+00:00",
+  "imagen": "data/exportacion/losrios/pdir/2026-12-29.png",
+  "bounds": [
+    [
+      -2.8000000000000034,
+      -80.59999999999997
+    ],
+    [
+      0.1599999999999966,
+      -78.31999999999996
+    ]
+  ],
+  "leyenda": {
+    "metodo": "Natural Breaks (Jenks)",
+    "categorias": 5,
+    "categorias_solicitadas": 5,
+    "titulo": "Acumulado estimado (mm)",
+    "ambito": "Provincia de Los Rios",
+    "rangos": [
+      "22.54–67.84",
+      ">67.84–116.83",
+      ">116.83–165.68",
+      ">165.68–213.06",
+      ">213.06–277.44"
+    ],
+    "limites": [
+      22.54,
+      67.84,
+      116.83,
+      165.68,
+      213.06,
+      277.44
+    ],
+    "colores": [
+      "#2892c7",
+      "#a0c29b",
+      "#fafa64",
+      "#fa8d34",
+      "#e81014"
+    ]
+  },
+  "minima_mm": 22.54,
+  "maxima_mm": 277.44,
+  "maxima_tabla_mm": 277.44,
+  "celdas_validas": 451,
+  "metodo_mascara": "Celdas nativas validas con interseccion de area positiva con los 13 cantones originales de Los Rios."
+}
